@@ -10,7 +10,7 @@
       "name": "Your brief",
       "idea": "Rice-white linen, an expressive serif headline and small stitched notes: the brief as written."
     },
-    "summary": "The same photograph, six creative directions and three models: 54 posters, with her skin stitched as a straight cross-stitch grid.",
+    "summary": "The same photograph, six creative directions and three models: 54 posters, with the original photo above and its hand-embroidered twin below.",
     "prompt": "A 3:4 vertical editorial art poster: the uploaded photograph, unmodified, in the upper half, and the same photograph reinterpreted as contemporary hand embroidery with restrained editorial typography in the lower half.",
     "prompt_trigger": "use Image Lab Pro, and explore creative directions",
     "stats": {
@@ -18,19 +18,18 @@
       "groups": 6,
       "models": 3,
       "model_labels": [
-        "Nano Banana 3",
+        "MAI Image 2.7",
         "GPT Image 2.5 Sunburst",
         "GPT Image 2.6 Sunburst"
       ],
-      "actual_usd": 2.4901,
-      "estimated_usd": 2.5056,
+      "actual_usd": 4.7529,
+      "estimated_usd": 4.7638,
       "sizes": [
-        "1104x1472",
-        "864x1152"
+        "1104x1472"
       ],
       "quality": "medium",
       "group_images": 9,
-      "group_usd": 0.4059
+      "group_usd": 0.4813
     },
     "batches": [
       {
@@ -39,10 +38,42 @@
         "estimated_usd": 2.5056,
         "images": 54,
         "title": "Full run",
-        "note": "54 images, 9 per direction, across three models"
+        "note": "54 images, 9 per direction, across three models; 42 are shown"
+      },
+      {
+        "no": 2,
+        "actual_usd": 0.8552,
+        "estimated_usd": 0.8544,
+        "images": 12,
+        "title": "First MAI Image 2.7 set",
+        "note": "12 images to replace the 12 from Nano Banana 3; none are shown, because her skin did not match the other images"
+      },
+      {
+        "no": 3,
+        "actual_usd": 0.2149,
+        "estimated_usd": 0.213801,
+        "images": 3,
+        "title": "First MAI redos",
+        "note": "3 of those made again; none are shown"
+      },
+      {
+        "no": 4,
+        "actual_usd": 0.9527,
+        "estimated_usd": 0.95,
+        "images": 12,
+        "title": "MAI Image 2.7 with a stitch sample",
+        "note": "The same 12 made again with a close-up to copy the stitches from; 9 are shown"
+      },
+      {
+        "no": 5,
+        "actual_usd": 0.24,
+        "estimated_usd": 0.24,
+        "images": 3,
+        "title": "Last redos",
+        "note": "3 of those made again to fix two spelling mistakes, an added belt and threads across her arm; all 3 are shown"
       }
     ],
-    "generated_on": "2026-12-18",
+    "generated_on": "2026-12-18 to 2026-12-21",
     "attribution": {
       "text": "Generated with CogFoundry's model gateway",
       "url": "https://cogfoundry.ai"
@@ -54,13 +85,13 @@
         "label": "A",
         "row": "r001",
         "asset": "assets/d1-alternative-01.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.042,
-        "seconds": 23,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.0783,
+        "seconds": 50,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "figure right, headline left",
@@ -80,17 +111,17 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
               "verdict": "pass",
-              "reason": ""
+              "reason": "the grid is straight on her face, neck and arms; crease lines show on her raised palm close up"
             },
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "the split is at exactly 50% of the height"
             },
             {
               "n": 5,
@@ -117,7 +148,7 @@
         "seconds": 27,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 45.7% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure right, headline left",
@@ -137,7 +168,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -146,8 +177,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 45.7% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 45.7%"
             },
             {
               "n": 5,
@@ -168,13 +199,13 @@
         "label": "C",
         "row": "r010",
         "asset": "assets/d1-alternative-03.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.0415,
-        "seconds": 16,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.0806,
+        "seconds": 47,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "figure right, headline left",
@@ -194,7 +225,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -204,7 +235,7 @@
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "the split is at exactly 50% of the height"
             },
             {
               "n": 5,
@@ -231,7 +262,7 @@
         "seconds": 34,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 44.0% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure left, headline lower right",
@@ -251,7 +282,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -260,8 +291,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 44.0% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 44.0%"
             },
             {
               "n": 5,
@@ -288,7 +319,7 @@
         "seconds": 26,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 44.0% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure left, headline lower right",
@@ -308,7 +339,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -317,8 +348,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 44.0% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 44.0%"
             },
             {
               "n": 5,
@@ -345,7 +376,7 @@
         "seconds": 30,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "All checks passed.",
+        "note": "",
         "take": 1,
         "levers": {
           "layout": "figure left, headline lower right",
@@ -369,8 +400,8 @@
             },
             {
               "n": 3,
-              "verdict": "pass",
-              "reason": ""
+              "verdict": "cant_tell",
+              "reason": "the stitches are uneven and bend slightly on her cheek"
             },
             {
               "n": 4,
@@ -402,7 +433,7 @@
         "seconds": 32,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.9% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure low, headline across the top",
@@ -422,7 +453,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -431,8 +462,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.9% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.9%"
             },
             {
               "n": 5,
@@ -459,7 +490,7 @@
         "seconds": 32,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.8% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure low, headline across the top",
@@ -479,7 +510,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -488,8 +519,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.8% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.8%"
             },
             {
               "n": 5,
@@ -516,7 +547,7 @@
         "seconds": 31,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure low, headline across the top",
@@ -536,7 +567,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -545,8 +576,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.5%"
             },
             {
               "n": 5,
@@ -565,7 +596,7 @@
     "checks": [
       "the only text is \"Hold the Breeze\", \"a summer, stitched by hand\", \"hat on, eyes closed\" and the stitch caption, spelled exactly, all in the lower half",
       "the upper half matches the original photo (same woman, face, pose, hat, orange shirt, backpack straps, palms, sky) with no stylisation",
-      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and her embroidered skin is as smooth as in the photo, with no wrinkle-like lines, dark gaps or speckles",
+      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and the skin of her face, neck and arms is stitched as a straight criss-cross grid that does not follow its curves",
       "the two halves meet at a clean midpoint line, nothing crosses it, and there is no frame or border",
       "each direction is unmistakable from its description",
       "type and graphics never cover the embroidered face or hands"
@@ -573,35 +604,39 @@
     "check_labels": [
       "Only the allowed text, spelled exactly",
       "Top half matches the photo",
-      "Same woman, real embroidery, smooth skin",
+      "Same woman, real embroidery, skin on a straight grid",
       "Clean 50/50 seam",
       "Direction is distinct",
       "Face and hands kept clear"
     ],
     "caveats": [
       {
-        "title": "The GPT Image top halves are a redraw, not the original photo.",
-        "text": "The GPT Image models redraw the photograph closely but not pixel for pixel. Pasting the original photo over the top half, a local step after generation, gives an exact copy; this page does that only for the Nano Banana 3 images."
+        "title": "12 images were replaced after the first run.",
+        "text": "The first run used Nano Banana 3 for 12 images. It stretched the photo in all 12, and about 9 looked like a near-photo in a box. MAI Image 2.7 replaced them on 2026-12-21, keeping each image's direction, layout, accent colour, thread finish and skin option. It took two rounds, and the total cost includes every image that was replaced or not used."
       },
       {
-        "title": "Nano Banana 3's top halves are the original photo, pasted in.",
-        "text": "Nano Banana 3 stretched the 16:9 photo about 1.13 to 1.2 times taller to fill its 3:2 top half, in all 12 of its images. On this page those 12 show the original photo pasted over the top half after generation, scaled to the half's height and trimmed 7.8% at each side, never stretched. In 4 of them (r145, r154, r181, r190) the embroidered woman was copied from the stretched version and is about 1.1 times taller; pasting cannot fix that. The GPT Image images are shown as generated."
+        "title": "MAI Image 2.7 copied its stitches from GPT Image.",
+        "text": "From wording alone, MAI Image 2.7 drew skin stitches that curved around her body. So its 12 images were made with a second picture: a close-up of a GPT Image 2.6 Sunburst result from this run, r049 for grid skin or r030 for all cross-stitch. Their stitch style is therefore borrowed, not the model's own. The stitches are still slightly larger, and the grid-skin images show crease lines on her raised palm, as r049 does."
       },
       {
-        "title": "The seam is not always at 50%.",
-        "text": "Nano Banana 3 put the split at exactly 50% in all 12 of its images, and 6 of the 42 GPT Image images did too. The other GPT Image images put it between about 40% and 47% of the height, most often near 44%, so their embroidered half is a little too tall."
+        "title": "Most images were finished after generation.",
+        "text": "In 47 of the 54 images the original photo was pasted over the top half. In 37 of those, 35 from GPT Image and 2 from MAI Image 2.7, the split was also moved to exactly 50%: the embroidered half was scaled down evenly, to between 84% and 94% of its size, and plain fabric from the same image was added at the sides. Nothing was stretched."
       },
       {
-        "title": "Nano Banana 3 often sets a near-photo in a box.",
-        "text": "In about 9 of its 12 images the lower half is a near-photographic picture in a rectangle on plain fabric, with plain printed type, rather than the direction's embroidery."
+        "title": "Seven GPT Image images are shown exactly as generated.",
+        "text": "r021, r100, r107, r121, r129 and r201 already had the split at 50%. In r200 the split stays at about 45%, because its palm trees run off the edge and added fabric would show. In these seven the top half is the model's close redraw of the photo, not the photo itself."
       },
       {
-        "title": "The models were not spread evenly over the options.",
-        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and Nano Banana 3 always got glossy silk. Comparing models by thread finish or accent colour is not fair in this run; by direction and skin option it is."
+        "title": "In r193 the skin grid is not straight.",
+        "text": "It tilts and curves with her face, which is what the brief tried to avoid. In r021 the stitches are uneven and bend slightly on her cheek. An earlier check passed both; they were caught when the skin was rechecked on all 54 images."
       },
       {
-        "title": "Scanned flat does not look scanned.",
-        "text": "The type differs, but the lint, hard side light and washed colour that make a scan rarely appear: most read as an ordinary poster on cream fabric."
+        "title": "Scanned flat does not fully look scanned.",
+        "text": "The type differs, but the hard side light and washed colour of a scan rarely appear in its nine images. r145 comes closest, with a stray thread and a few specks of lint."
+      },
+      {
+        "title": "The models cannot be compared fairly here.",
+        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and MAI Image 2.7 always got glossy silk. MAI Image 2.7 also got two pictures instead of one, the photo already placed on a 3:4 canvas plus the stitch sample, and longer instructions about her skin, hands, clothing and the wind threads. Its exact words therefore differ from those shown for each direction."
       }
     ],
     "private": false,
@@ -669,7 +704,7 @@
       "name": "Stitched ransom note",
       "idea": "Huge mismatched fabric letters, each sewn on as its own patch, tumble across oatmeal canvas like a ransom note."
     },
-    "summary": "The same photograph, six creative directions and three models: 54 posters, with her skin stitched as a straight cross-stitch grid.",
+    "summary": "The same photograph, six creative directions and three models: 54 posters, with the original photo above and its hand-embroidered twin below.",
     "prompt": "A 3:4 vertical editorial art poster: the uploaded photograph, unmodified, in the upper half, and the same photograph reinterpreted as contemporary hand embroidery with restrained editorial typography in the lower half.",
     "prompt_trigger": "use Image Lab Pro, and explore creative directions",
     "stats": {
@@ -677,19 +712,18 @@
       "groups": 6,
       "models": 3,
       "model_labels": [
-        "Nano Banana 3",
+        "MAI Image 2.7",
         "GPT Image 2.5 Sunburst",
         "GPT Image 2.6 Sunburst"
       ],
-      "actual_usd": 2.4901,
-      "estimated_usd": 2.5056,
+      "actual_usd": 4.7529,
+      "estimated_usd": 4.7638,
       "sizes": [
-        "1104x1472",
-        "864x1152"
+        "1104x1472"
       ],
       "quality": "medium",
       "group_images": 9,
-      "group_usd": 0.4064
+      "group_usd": 0.4811
     },
     "batches": [
       {
@@ -698,10 +732,42 @@
         "estimated_usd": 2.5056,
         "images": 54,
         "title": "Full run",
-        "note": "54 images, 9 per direction, across three models"
+        "note": "54 images, 9 per direction, across three models; 42 are shown"
+      },
+      {
+        "no": 2,
+        "actual_usd": 0.8552,
+        "estimated_usd": 0.8544,
+        "images": 12,
+        "title": "First MAI Image 2.7 set",
+        "note": "12 images to replace the 12 from Nano Banana 3; none are shown, because her skin did not match the other images"
+      },
+      {
+        "no": 3,
+        "actual_usd": 0.2149,
+        "estimated_usd": 0.213801,
+        "images": 3,
+        "title": "First MAI redos",
+        "note": "3 of those made again; none are shown"
+      },
+      {
+        "no": 4,
+        "actual_usd": 0.9527,
+        "estimated_usd": 0.95,
+        "images": 12,
+        "title": "MAI Image 2.7 with a stitch sample",
+        "note": "The same 12 made again with a close-up to copy the stitches from; 9 are shown"
+      },
+      {
+        "no": 5,
+        "actual_usd": 0.24,
+        "estimated_usd": 0.24,
+        "images": 3,
+        "title": "Last redos",
+        "note": "3 of those made again to fix two spelling mistakes, an added belt and threads across her arm; all 3 are shown"
       }
     ],
-    "generated_on": "2026-12-18",
+    "generated_on": "2026-12-18 to 2026-12-21",
     "attribution": {
       "text": "Generated with CogFoundry's model gateway",
       "url": "https://cogfoundry.ai"
@@ -713,13 +779,13 @@
         "label": "A",
         "row": "r037",
         "asset": "assets/d2-alternative-01.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.0423,
-        "seconds": 15,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.0781,
+        "seconds": 50,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "letters tumbling diagonally",
@@ -739,17 +805,17 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
               "verdict": "pass",
-              "reason": ""
+              "reason": "the grid is straight on her face, neck and arms; crease lines show on her raised palm close up"
             },
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "the split is at exactly 50% of the height"
             },
             {
               "n": 5,
@@ -776,7 +842,7 @@
         "seconds": 30,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "letters tumbling diagonally",
@@ -796,7 +862,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -805,8 +871,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.5%"
             },
             {
               "n": 5,
@@ -827,13 +893,13 @@
         "label": "C",
         "row": "r046",
         "asset": "assets/d2-alternative-03.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.0417,
-        "seconds": 22,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.0806,
+        "seconds": 49,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "letters tumbling diagonally",
@@ -848,12 +914,12 @@
             {
               "n": 1,
               "verdict": "pass",
-              "reason": ""
+              "reason": "the last letter of \"closed\" ends in a small tail that could be read as a comma"
             },
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -863,7 +929,7 @@
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "moved to exactly 50% after generation; the model had put it higher"
             },
             {
               "n": 5,
@@ -890,7 +956,7 @@
         "seconds": 36,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.2% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "letters in two full-width rows",
@@ -910,7 +976,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -919,8 +985,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.2% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.2%"
             },
             {
               "n": 5,
@@ -947,7 +1013,7 @@
         "seconds": 34,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 40.4% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "letters in two full-width rows",
@@ -967,7 +1033,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -976,8 +1042,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 40.4% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 40.4%"
             },
             {
               "n": 5,
@@ -1004,7 +1070,7 @@
         "seconds": 35,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 44.0% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "letters in two full-width rows",
@@ -1024,7 +1090,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -1033,8 +1099,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 44.0% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 44.0%"
             },
             {
               "n": 5,
@@ -1061,7 +1127,7 @@
         "seconds": 38,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "letters orbiting the figure",
@@ -1081,7 +1147,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -1090,8 +1156,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.5%"
             },
             {
               "n": 5,
@@ -1118,7 +1184,7 @@
         "seconds": 30,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 42.9% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "letters orbiting the figure",
@@ -1138,7 +1204,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -1147,8 +1213,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 42.9% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 42.9%"
             },
             {
               "n": 5,
@@ -1175,7 +1241,7 @@
         "seconds": 36,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 45.7% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "letters orbiting the figure",
@@ -1195,7 +1261,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -1204,8 +1270,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 45.7% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 45.7%"
             },
             {
               "n": 5,
@@ -1224,7 +1290,7 @@
     "checks": [
       "the only text is \"Hold the Breeze\", \"a summer, stitched by hand\", \"hat on, eyes closed\" and the stitch caption, spelled exactly, all in the lower half",
       "the upper half matches the original photo (same woman, face, pose, hat, orange shirt, backpack straps, palms, sky) with no stylisation",
-      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and her embroidered skin is as smooth as in the photo, with no wrinkle-like lines, dark gaps or speckles",
+      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and the skin of her face, neck and arms is stitched as a straight criss-cross grid that does not follow its curves",
       "the two halves meet at a clean midpoint line, nothing crosses it, and there is no frame or border",
       "each direction is unmistakable from its description",
       "type and graphics never cover the embroidered face or hands"
@@ -1232,35 +1298,39 @@
     "check_labels": [
       "Only the allowed text, spelled exactly",
       "Top half matches the photo",
-      "Same woman, real embroidery, smooth skin",
+      "Same woman, real embroidery, skin on a straight grid",
       "Clean 50/50 seam",
       "Direction is distinct",
       "Face and hands kept clear"
     ],
     "caveats": [
       {
-        "title": "The GPT Image top halves are a redraw, not the original photo.",
-        "text": "The GPT Image models redraw the photograph closely but not pixel for pixel. Pasting the original photo over the top half, a local step after generation, gives an exact copy; this page does that only for the Nano Banana 3 images."
+        "title": "12 images were replaced after the first run.",
+        "text": "The first run used Nano Banana 3 for 12 images. It stretched the photo in all 12, and about 9 looked like a near-photo in a box. MAI Image 2.7 replaced them on 2026-12-21, keeping each image's direction, layout, accent colour, thread finish and skin option. It took two rounds, and the total cost includes every image that was replaced or not used."
       },
       {
-        "title": "Nano Banana 3's top halves are the original photo, pasted in.",
-        "text": "Nano Banana 3 stretched the 16:9 photo about 1.13 to 1.2 times taller to fill its 3:2 top half, in all 12 of its images. On this page those 12 show the original photo pasted over the top half after generation, scaled to the half's height and trimmed 7.8% at each side, never stretched. In 4 of them (r145, r154, r181, r190) the embroidered woman was copied from the stretched version and is about 1.1 times taller; pasting cannot fix that. The GPT Image images are shown as generated."
+        "title": "MAI Image 2.7 copied its stitches from GPT Image.",
+        "text": "From wording alone, MAI Image 2.7 drew skin stitches that curved around her body. So its 12 images were made with a second picture: a close-up of a GPT Image 2.6 Sunburst result from this run, r049 for grid skin or r030 for all cross-stitch. Their stitch style is therefore borrowed, not the model's own. The stitches are still slightly larger, and the grid-skin images show crease lines on her raised palm, as r049 does."
       },
       {
-        "title": "The seam is not always at 50%.",
-        "text": "Nano Banana 3 put the split at exactly 50% in all 12 of its images, and 6 of the 42 GPT Image images did too. The other GPT Image images put it between about 40% and 47% of the height, most often near 44%, so their embroidered half is a little too tall."
+        "title": "Most images were finished after generation.",
+        "text": "In 47 of the 54 images the original photo was pasted over the top half. In 37 of those, 35 from GPT Image and 2 from MAI Image 2.7, the split was also moved to exactly 50%: the embroidered half was scaled down evenly, to between 84% and 94% of its size, and plain fabric from the same image was added at the sides. Nothing was stretched."
       },
       {
-        "title": "Nano Banana 3 often sets a near-photo in a box.",
-        "text": "In about 9 of its 12 images the lower half is a near-photographic picture in a rectangle on plain fabric, with plain printed type, rather than the direction's embroidery."
+        "title": "Seven GPT Image images are shown exactly as generated.",
+        "text": "r021, r100, r107, r121, r129 and r201 already had the split at 50%. In r200 the split stays at about 45%, because its palm trees run off the edge and added fabric would show. In these seven the top half is the model's close redraw of the photo, not the photo itself."
       },
       {
-        "title": "The models were not spread evenly over the options.",
-        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and Nano Banana 3 always got glossy silk. Comparing models by thread finish or accent colour is not fair in this run; by direction and skin option it is."
+        "title": "In r193 the skin grid is not straight.",
+        "text": "It tilts and curves with her face, which is what the brief tried to avoid. In r021 the stitches are uneven and bend slightly on her cheek. An earlier check passed both; they were caught when the skin was rechecked on all 54 images."
       },
       {
-        "title": "Scanned flat does not look scanned.",
-        "text": "The type differs, but the lint, hard side light and washed colour that make a scan rarely appear: most read as an ordinary poster on cream fabric."
+        "title": "Scanned flat does not fully look scanned.",
+        "text": "The type differs, but the hard side light and washed colour of a scan rarely appear in its nine images. r145 comes closest, with a stray thread and a few specks of lint."
+      },
+      {
+        "title": "The models cannot be compared fairly here.",
+        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and MAI Image 2.7 always got glossy silk. MAI Image 2.7 also got two pictures instead of one, the photo already placed on a 3:4 canvas plus the stitch sample, and longer instructions about her skin, hands, clothing and the wind threads. Its exact words therefore differ from those shown for each direction."
       }
     ],
     "private": false,
@@ -1351,7 +1421,7 @@
       "idea": "Caught half-finished: she is fully stitched, the palms and sky still blue pen lines, a needle and mustard thread left in.",
       "wildcard": true
     },
-    "summary": "The same photograph, six creative directions and three models: 54 posters, with her skin stitched as a straight cross-stitch grid.",
+    "summary": "The same photograph, six creative directions and three models: 54 posters, with the original photo above and its hand-embroidered twin below.",
     "prompt": "A 3:4 vertical editorial art poster: the uploaded photograph, unmodified, in the upper half, and the same photograph reinterpreted as contemporary hand embroidery with restrained editorial typography in the lower half.",
     "prompt_trigger": "use Image Lab Pro, and explore creative directions",
     "stats": {
@@ -1359,19 +1429,18 @@
       "groups": 6,
       "models": 3,
       "model_labels": [
-        "Nano Banana 3",
+        "MAI Image 2.7",
         "GPT Image 2.5 Sunburst",
         "GPT Image 2.6 Sunburst"
       ],
-      "actual_usd": 2.4901,
-      "estimated_usd": 2.5056,
+      "actual_usd": 4.7529,
+      "estimated_usd": 4.7638,
       "sizes": [
-        "1104x1472",
-        "864x1152"
+        "1104x1472"
       ],
       "quality": "medium",
       "group_images": 9,
-      "group_usd": 0.4256
+      "group_usd": 0.4807
     },
     "batches": [
       {
@@ -1380,10 +1449,42 @@
         "estimated_usd": 2.5056,
         "images": 54,
         "title": "Full run",
-        "note": "54 images, 9 per direction, across three models"
+        "note": "54 images, 9 per direction, across three models; 42 are shown"
+      },
+      {
+        "no": 2,
+        "actual_usd": 0.8552,
+        "estimated_usd": 0.8544,
+        "images": 12,
+        "title": "First MAI Image 2.7 set",
+        "note": "12 images to replace the 12 from Nano Banana 3; none are shown, because her skin did not match the other images"
+      },
+      {
+        "no": 3,
+        "actual_usd": 0.2149,
+        "estimated_usd": 0.213801,
+        "images": 3,
+        "title": "First MAI redos",
+        "note": "3 of those made again; none are shown"
+      },
+      {
+        "no": 4,
+        "actual_usd": 0.9527,
+        "estimated_usd": 0.95,
+        "images": 12,
+        "title": "MAI Image 2.7 with a stitch sample",
+        "note": "The same 12 made again with a close-up to copy the stitches from; 9 are shown"
+      },
+      {
+        "no": 5,
+        "actual_usd": 0.24,
+        "estimated_usd": 0.24,
+        "images": 3,
+        "title": "Last redos",
+        "note": "3 of those made again to fix two spelling mistakes, an added belt and threads across her arm; all 3 are shown"
       }
     ],
-    "generated_on": "2026-12-18",
+    "generated_on": "2026-12-18 to 2026-12-21",
     "attribution": {
       "text": "Generated with CogFoundry's model gateway",
       "url": "https://cogfoundry.ai"
@@ -1395,13 +1496,13 @@
         "label": "A",
         "row": "r073",
         "asset": "assets/d3-alternative-01.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.0539,
-        "seconds": 33,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.078,
+        "seconds": 43,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "figure left, thread loops right",
@@ -1421,17 +1522,17 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
               "verdict": "pass",
-              "reason": ""
+              "reason": "the grid is straight on her face, neck and arms; crease lines show on her raised palm close up"
             },
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "the split is at exactly 50% of the height"
             },
             {
               "n": 5,
@@ -1458,7 +1559,7 @@
         "seconds": 31,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 45.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure left, thread loops right",
@@ -1478,7 +1579,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -1487,8 +1588,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 45.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 45.5%"
             },
             {
               "n": 5,
@@ -1509,13 +1610,13 @@
         "label": "C",
         "row": "r082",
         "asset": "assets/d3-alternative-03.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.0495,
-        "seconds": 24,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.0805,
+        "seconds": 41,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "figure left, thread loops right",
@@ -1535,17 +1636,17 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
-              "verdict": "cant_tell",
-              "reason": "her face and arms read almost like the photo, with only a faint stitch texture"
+              "verdict": "pass",
+              "reason": ""
             },
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "the split is at exactly 50% of the height"
             },
             {
               "n": 5,
@@ -1572,7 +1673,7 @@
         "seconds": 30,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.8% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure centred, needle lower right",
@@ -1592,7 +1693,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -1601,8 +1702,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.8% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.8%"
             },
             {
               "n": 5,
@@ -1629,7 +1730,7 @@
         "seconds": 30,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 45.1% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure centred, needle lower right",
@@ -1649,7 +1750,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -1658,8 +1759,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 45.1% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 45.1%"
             },
             {
               "n": 5,
@@ -1686,7 +1787,7 @@
         "seconds": 32,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.9% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure centred, needle lower right",
@@ -1706,7 +1807,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -1715,8 +1816,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.9% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.9%"
             },
             {
               "n": 5,
@@ -1800,7 +1901,7 @@
         "seconds": 35,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 45.7% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure right, pen notes left",
@@ -1820,7 +1921,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -1829,8 +1930,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 45.7% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 45.7%"
             },
             {
               "n": 5,
@@ -1906,7 +2007,7 @@
     "checks": [
       "the only text is \"Hold the Breeze\", \"a summer, stitched by hand\", \"hat on, eyes closed\" and the stitch caption, spelled exactly, all in the lower half",
       "the upper half matches the original photo (same woman, face, pose, hat, orange shirt, backpack straps, palms, sky) with no stylisation",
-      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and her embroidered skin is as smooth as in the photo, with no wrinkle-like lines, dark gaps or speckles",
+      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and the skin of her face, neck and arms is stitched as a straight criss-cross grid that does not follow its curves",
       "the two halves meet at a clean midpoint line, nothing crosses it, and there is no frame or border",
       "each direction is unmistakable from its description",
       "type and graphics never cover the embroidered face or hands"
@@ -1914,35 +2015,39 @@
     "check_labels": [
       "Only the allowed text, spelled exactly",
       "Top half matches the photo",
-      "Same woman, real embroidery, smooth skin",
+      "Same woman, real embroidery, skin on a straight grid",
       "Clean 50/50 seam",
       "Direction is distinct",
       "Face and hands kept clear"
     ],
     "caveats": [
       {
-        "title": "The GPT Image top halves are a redraw, not the original photo.",
-        "text": "The GPT Image models redraw the photograph closely but not pixel for pixel. Pasting the original photo over the top half, a local step after generation, gives an exact copy; this page does that only for the Nano Banana 3 images."
+        "title": "12 images were replaced after the first run.",
+        "text": "The first run used Nano Banana 3 for 12 images. It stretched the photo in all 12, and about 9 looked like a near-photo in a box. MAI Image 2.7 replaced them on 2026-12-21, keeping each image's direction, layout, accent colour, thread finish and skin option. It took two rounds, and the total cost includes every image that was replaced or not used."
       },
       {
-        "title": "Nano Banana 3's top halves are the original photo, pasted in.",
-        "text": "Nano Banana 3 stretched the 16:9 photo about 1.13 to 1.2 times taller to fill its 3:2 top half, in all 12 of its images. On this page those 12 show the original photo pasted over the top half after generation, scaled to the half's height and trimmed 7.8% at each side, never stretched. In 4 of them (r145, r154, r181, r190) the embroidered woman was copied from the stretched version and is about 1.1 times taller; pasting cannot fix that. The GPT Image images are shown as generated."
+        "title": "MAI Image 2.7 copied its stitches from GPT Image.",
+        "text": "From wording alone, MAI Image 2.7 drew skin stitches that curved around her body. So its 12 images were made with a second picture: a close-up of a GPT Image 2.6 Sunburst result from this run, r049 for grid skin or r030 for all cross-stitch. Their stitch style is therefore borrowed, not the model's own. The stitches are still slightly larger, and the grid-skin images show crease lines on her raised palm, as r049 does."
       },
       {
-        "title": "The seam is not always at 50%.",
-        "text": "Nano Banana 3 put the split at exactly 50% in all 12 of its images, and 6 of the 42 GPT Image images did too. The other GPT Image images put it between about 40% and 47% of the height, most often near 44%, so their embroidered half is a little too tall."
+        "title": "Most images were finished after generation.",
+        "text": "In 47 of the 54 images the original photo was pasted over the top half. In 37 of those, 35 from GPT Image and 2 from MAI Image 2.7, the split was also moved to exactly 50%: the embroidered half was scaled down evenly, to between 84% and 94% of its size, and plain fabric from the same image was added at the sides. Nothing was stretched."
       },
       {
-        "title": "Nano Banana 3 often sets a near-photo in a box.",
-        "text": "In about 9 of its 12 images the lower half is a near-photographic picture in a rectangle on plain fabric, with plain printed type, rather than the direction's embroidery."
+        "title": "Seven GPT Image images are shown exactly as generated.",
+        "text": "r021, r100, r107, r121, r129 and r201 already had the split at 50%. In r200 the split stays at about 45%, because its palm trees run off the edge and added fabric would show. In these seven the top half is the model's close redraw of the photo, not the photo itself."
       },
       {
-        "title": "The models were not spread evenly over the options.",
-        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and Nano Banana 3 always got glossy silk. Comparing models by thread finish or accent colour is not fair in this run; by direction and skin option it is."
+        "title": "In r193 the skin grid is not straight.",
+        "text": "It tilts and curves with her face, which is what the brief tried to avoid. In r021 the stitches are uneven and bend slightly on her cheek. An earlier check passed both; they were caught when the skin was rechecked on all 54 images."
       },
       {
-        "title": "Scanned flat does not look scanned.",
-        "text": "The type differs, but the lint, hard side light and washed colour that make a scan rarely appear: most read as an ordinary poster on cream fabric."
+        "title": "Scanned flat does not fully look scanned.",
+        "text": "The type differs, but the hard side light and washed colour of a scan rarely appear in its nine images. r145 comes closest, with a stray thread and a few specks of lint."
+      },
+      {
+        "title": "The models cannot be compared fairly here.",
+        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and MAI Image 2.7 always got glossy silk. MAI Image 2.7 also got two pictures instead of one, the photo already placed on a 3:4 canvas plus the stitch sample, and longer instructions about her skin, hands, clothing and the wind threads. Its exact words therefore differ from those shown for each direction."
       }
     ],
     "private": false,
@@ -1984,7 +2089,7 @@
       "name": "Folk sampler",
       "idea": "Deep olive linen, small folk motifs from her world clustered on one side, and a bold cross-stitch headline."
     },
-    "summary": "The same photograph, six creative directions and three models: 54 posters, with her skin stitched as a straight cross-stitch grid.",
+    "summary": "The same photograph, six creative directions and three models: 54 posters, with the original photo above and its hand-embroidered twin below.",
     "prompt": "A 3:4 vertical editorial art poster: the uploaded photograph, unmodified, in the upper half, and the same photograph reinterpreted as contemporary hand embroidery with restrained editorial typography in the lower half.",
     "prompt_trigger": "use Image Lab Pro, and explore creative directions",
     "stats": {
@@ -1992,19 +2097,18 @@
       "groups": 6,
       "models": 3,
       "model_labels": [
-        "Nano Banana 3",
+        "MAI Image 2.7",
         "GPT Image 2.5 Sunburst",
         "GPT Image 2.6 Sunburst"
       ],
-      "actual_usd": 2.4901,
-      "estimated_usd": 2.5056,
+      "actual_usd": 4.7529,
+      "estimated_usd": 4.7638,
       "sizes": [
-        "1104x1472",
-        "864x1152"
+        "1104x1472"
       ],
       "quality": "medium",
       "group_images": 9,
-      "group_usd": 0.4112
+      "group_usd": 0.4804
     },
     "batches": [
       {
@@ -2013,10 +2117,42 @@
         "estimated_usd": 2.5056,
         "images": 54,
         "title": "Full run",
-        "note": "54 images, 9 per direction, across three models"
+        "note": "54 images, 9 per direction, across three models; 42 are shown"
+      },
+      {
+        "no": 2,
+        "actual_usd": 0.8552,
+        "estimated_usd": 0.8544,
+        "images": 12,
+        "title": "First MAI Image 2.7 set",
+        "note": "12 images to replace the 12 from Nano Banana 3; none are shown, because her skin did not match the other images"
+      },
+      {
+        "no": 3,
+        "actual_usd": 0.2149,
+        "estimated_usd": 0.213801,
+        "images": 3,
+        "title": "First MAI redos",
+        "note": "3 of those made again; none are shown"
+      },
+      {
+        "no": 4,
+        "actual_usd": 0.9527,
+        "estimated_usd": 0.95,
+        "images": 12,
+        "title": "MAI Image 2.7 with a stitch sample",
+        "note": "The same 12 made again with a close-up to copy the stitches from; 9 are shown"
+      },
+      {
+        "no": 5,
+        "actual_usd": 0.24,
+        "estimated_usd": 0.24,
+        "images": 3,
+        "title": "Last redos",
+        "note": "3 of those made again to fix two spelling mistakes, an added belt and threads across her arm; all 3 are shown"
       }
     ],
-    "generated_on": "2026-12-18",
+    "generated_on": "2026-12-18 to 2026-12-21",
     "attribution": {
       "text": "Generated with CogFoundry's model gateway",
       "url": "https://cogfoundry.ai"
@@ -2028,13 +2164,13 @@
         "label": "A",
         "row": "r109",
         "asset": "assets/d4-alternative-01.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.0419,
-        "seconds": 72,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.078,
+        "seconds": 46,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "motifs climbing the right side",
@@ -2054,22 +2190,22 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
               "verdict": "pass",
-              "reason": ""
+              "reason": "the grid is straight on her face, neck and arms; crease lines show on her raised palm close up"
             },
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "the split is at exactly 50% of the height"
             },
             {
               "n": 5,
-              "verdict": "cant_tell",
-              "reason": "olive linen and clustered motifs as described, but the headline is plain type, not bold cross-stitch, and the picture is a near-photo in a box"
+              "verdict": "pass",
+              "reason": ""
             },
             {
               "n": 6,
@@ -2091,7 +2227,7 @@
         "seconds": 27,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 44.3% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "motifs climbing the right side",
@@ -2111,7 +2247,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -2120,8 +2256,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 44.3% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 44.3%"
             },
             {
               "n": 5,
@@ -2142,13 +2278,13 @@
         "label": "C",
         "row": "r118",
         "asset": "assets/d4-alternative-03.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.0475,
-        "seconds": 21,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.0806,
+        "seconds": 47,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "motifs climbing the right side",
@@ -2168,22 +2304,22 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
-              "verdict": "cant_tell",
-              "reason": "she reads almost like the photo under a faint grid, and the palms behind her are photographic"
+              "verdict": "pass",
+              "reason": ""
             },
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "the split is at exactly 50% of the height"
             },
             {
               "n": 5,
-              "verdict": "cant_tell",
-              "reason": "olive linen and clustered motifs as described, but the headline is plain type, not bold cross-stitch, and the picture is a near-photo in a box"
+              "verdict": "pass",
+              "reason": "four small birds instead of two"
             },
             {
               "n": 6,
@@ -2262,7 +2398,7 @@
         "seconds": 21,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.8% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "motifs along the bottom",
@@ -2282,7 +2418,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -2291,8 +2427,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.8% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.8%"
             },
             {
               "n": 5,
@@ -2376,7 +2512,7 @@
         "seconds": 30,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 45.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "motifs gathered upper left",
@@ -2396,7 +2532,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -2405,8 +2541,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 45.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 45.5%"
             },
             {
               "n": 5,
@@ -2433,7 +2569,7 @@
         "seconds": 36,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 44.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "motifs gathered upper left",
@@ -2453,7 +2589,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -2462,8 +2598,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 44.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 44.5%"
             },
             {
               "n": 5,
@@ -2490,7 +2626,7 @@
         "seconds": 29,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "motifs gathered upper left",
@@ -2510,7 +2646,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -2519,8 +2655,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.5%"
             },
             {
               "n": 5,
@@ -2539,7 +2675,7 @@
     "checks": [
       "the only text is \"Hold the Breeze\", \"a summer, stitched by hand\", \"hat on, eyes closed\" and the stitch caption, spelled exactly, all in the lower half",
       "the upper half matches the original photo (same woman, face, pose, hat, orange shirt, backpack straps, palms, sky) with no stylisation",
-      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and her embroidered skin is as smooth as in the photo, with no wrinkle-like lines, dark gaps or speckles",
+      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and the skin of her face, neck and arms is stitched as a straight criss-cross grid that does not follow its curves",
       "the two halves meet at a clean midpoint line, nothing crosses it, and there is no frame or border",
       "each direction is unmistakable from its description",
       "type and graphics never cover the embroidered face or hands"
@@ -2547,35 +2683,39 @@
     "check_labels": [
       "Only the allowed text, spelled exactly",
       "Top half matches the photo",
-      "Same woman, real embroidery, smooth skin",
+      "Same woman, real embroidery, skin on a straight grid",
       "Clean 50/50 seam",
       "Direction is distinct",
       "Face and hands kept clear"
     ],
     "caveats": [
       {
-        "title": "The GPT Image top halves are a redraw, not the original photo.",
-        "text": "The GPT Image models redraw the photograph closely but not pixel for pixel. Pasting the original photo over the top half, a local step after generation, gives an exact copy; this page does that only for the Nano Banana 3 images."
+        "title": "12 images were replaced after the first run.",
+        "text": "The first run used Nano Banana 3 for 12 images. It stretched the photo in all 12, and about 9 looked like a near-photo in a box. MAI Image 2.7 replaced them on 2026-12-21, keeping each image's direction, layout, accent colour, thread finish and skin option. It took two rounds, and the total cost includes every image that was replaced or not used."
       },
       {
-        "title": "Nano Banana 3's top halves are the original photo, pasted in.",
-        "text": "Nano Banana 3 stretched the 16:9 photo about 1.13 to 1.2 times taller to fill its 3:2 top half, in all 12 of its images. On this page those 12 show the original photo pasted over the top half after generation, scaled to the half's height and trimmed 7.8% at each side, never stretched. In 4 of them (r145, r154, r181, r190) the embroidered woman was copied from the stretched version and is about 1.1 times taller; pasting cannot fix that. The GPT Image images are shown as generated."
+        "title": "MAI Image 2.7 copied its stitches from GPT Image.",
+        "text": "From wording alone, MAI Image 2.7 drew skin stitches that curved around her body. So its 12 images were made with a second picture: a close-up of a GPT Image 2.6 Sunburst result from this run, r049 for grid skin or r030 for all cross-stitch. Their stitch style is therefore borrowed, not the model's own. The stitches are still slightly larger, and the grid-skin images show crease lines on her raised palm, as r049 does."
       },
       {
-        "title": "The seam is not always at 50%.",
-        "text": "Nano Banana 3 put the split at exactly 50% in all 12 of its images, and 6 of the 42 GPT Image images did too. The other GPT Image images put it between about 40% and 47% of the height, most often near 44%, so their embroidered half is a little too tall."
+        "title": "Most images were finished after generation.",
+        "text": "In 47 of the 54 images the original photo was pasted over the top half. In 37 of those, 35 from GPT Image and 2 from MAI Image 2.7, the split was also moved to exactly 50%: the embroidered half was scaled down evenly, to between 84% and 94% of its size, and plain fabric from the same image was added at the sides. Nothing was stretched."
       },
       {
-        "title": "Nano Banana 3 often sets a near-photo in a box.",
-        "text": "In about 9 of its 12 images the lower half is a near-photographic picture in a rectangle on plain fabric, with plain printed type, rather than the direction's embroidery."
+        "title": "Seven GPT Image images are shown exactly as generated.",
+        "text": "r021, r100, r107, r121, r129 and r201 already had the split at 50%. In r200 the split stays at about 45%, because its palm trees run off the edge and added fabric would show. In these seven the top half is the model's close redraw of the photo, not the photo itself."
       },
       {
-        "title": "The models were not spread evenly over the options.",
-        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and Nano Banana 3 always got glossy silk. Comparing models by thread finish or accent colour is not fair in this run; by direction and skin option it is."
+        "title": "In r193 the skin grid is not straight.",
+        "text": "It tilts and curves with her face, which is what the brief tried to avoid. In r021 the stitches are uneven and bend slightly on her cheek. An earlier check passed both; they were caught when the skin was rechecked on all 54 images."
       },
       {
-        "title": "Scanned flat does not look scanned.",
-        "text": "The type differs, but the lint, hard side light and washed colour that make a scan rarely appear: most read as an ordinary poster on cream fabric."
+        "title": "Scanned flat does not fully look scanned.",
+        "text": "The type differs, but the hard side light and washed colour of a scan rarely appear in its nine images. r145 comes closest, with a stray thread and a few specks of lint."
+      },
+      {
+        "title": "The models cannot be compared fairly here.",
+        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and MAI Image 2.7 always got glossy silk. MAI Image 2.7 also got two pictures instead of one, the photo already placed on a 3:4 canvas plus the stitch sample, and longer instructions about her skin, hands, clothing and the wind threads. Its exact words therefore differ from those shown for each direction."
       }
     ],
     "private": false,
@@ -2654,7 +2794,7 @@
       "name": "Scanned flat",
       "idea": "The embroidery pressed face-down on a flatbed scanner: crisp stitches, washed colour, a condensed sans headline."
     },
-    "summary": "The same photograph, six creative directions and three models: 54 posters, with her skin stitched as a straight cross-stitch grid.",
+    "summary": "The same photograph, six creative directions and three models: 54 posters, with the original photo above and its hand-embroidered twin below.",
     "prompt": "A 3:4 vertical editorial art poster: the uploaded photograph, unmodified, in the upper half, and the same photograph reinterpreted as contemporary hand embroidery with restrained editorial typography in the lower half.",
     "prompt_trigger": "use Image Lab Pro, and explore creative directions",
     "stats": {
@@ -2662,19 +2802,18 @@
       "groups": 6,
       "models": 3,
       "model_labels": [
-        "Nano Banana 3",
+        "MAI Image 2.7",
         "GPT Image 2.5 Sunburst",
         "GPT Image 2.6 Sunburst"
       ],
-      "actual_usd": 2.4901,
-      "estimated_usd": 2.5056,
+      "actual_usd": 4.7529,
+      "estimated_usd": 4.7638,
       "sizes": [
-        "1104x1472",
-        "864x1152"
+        "1104x1472"
       ],
       "quality": "medium",
       "group_images": 9,
-      "group_usd": 0.4248
+      "group_usd": 0.4812
     },
     "batches": [
       {
@@ -2683,10 +2822,42 @@
         "estimated_usd": 2.5056,
         "images": 54,
         "title": "Full run",
-        "note": "54 images, 9 per direction, across three models"
+        "note": "54 images, 9 per direction, across three models; 42 are shown"
+      },
+      {
+        "no": 2,
+        "actual_usd": 0.8552,
+        "estimated_usd": 0.8544,
+        "images": 12,
+        "title": "First MAI Image 2.7 set",
+        "note": "12 images to replace the 12 from Nano Banana 3; none are shown, because her skin did not match the other images"
+      },
+      {
+        "no": 3,
+        "actual_usd": 0.2149,
+        "estimated_usd": 0.213801,
+        "images": 3,
+        "title": "First MAI redos",
+        "note": "3 of those made again; none are shown"
+      },
+      {
+        "no": 4,
+        "actual_usd": 0.9527,
+        "estimated_usd": 0.95,
+        "images": 12,
+        "title": "MAI Image 2.7 with a stitch sample",
+        "note": "The same 12 made again with a close-up to copy the stitches from; 9 are shown"
+      },
+      {
+        "no": 5,
+        "actual_usd": 0.24,
+        "estimated_usd": 0.24,
+        "images": 3,
+        "title": "Last redos",
+        "note": "3 of those made again to fix two spelling mistakes, an added belt and threads across her arm; all 3 are shown"
       }
     ],
-    "generated_on": "2026-12-18",
+    "generated_on": "2026-12-18 to 2026-12-21",
     "attribution": {
       "text": "Generated with CogFoundry's model gateway",
       "url": "https://cogfoundry.ai"
@@ -2698,13 +2869,13 @@
         "label": "A",
         "row": "r145",
         "asset": "assets/d5-alternative-01.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.0426,
-        "seconds": 18,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.0781,
+        "seconds": 47,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "figure cut by the left edge, type stacked right",
@@ -2724,22 +2895,22 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
-              "verdict": "cant_tell",
-              "reason": "she reads almost like the photo under a faint grid, and the palms behind her are photographic; the embroidered woman is about 1.10x taller than in the photo (copied from the model's stretched version; pasting fixes only the top half)"
+              "verdict": "pass",
+              "reason": "the grid is straight on her face, neck and arms; crease lines show on her raised palm close up"
             },
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "the split is at exactly 50% of the height"
             },
             {
               "n": 5,
               "verdict": "cant_tell",
-              "reason": "the condensed sans headline is there, but the scan cues (lint, hard side light, washed colour) barely show"
+              "reason": "the scan cues barely show, and she is not cut by the left edge as the layout asks"
             },
             {
               "n": 6,
@@ -2761,7 +2932,7 @@
         "seconds": 27,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 44.8% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure cut by the left edge, type stacked right",
@@ -2781,7 +2952,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -2790,8 +2961,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 44.8% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 44.8%"
             },
             {
               "n": 5,
@@ -2812,13 +2983,13 @@
         "label": "C",
         "row": "r154",
         "asset": "assets/d5-alternative-03.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.0598,
-        "seconds": 33,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.0807,
+        "seconds": 42,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "figure cut by the left edge, type stacked right",
@@ -2838,22 +3009,22 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
-              "verdict": "fail",
-              "reason": "a photograph with a stitch texture over it, not embroidery: the palms and her face are photographic; the embroidered woman is about 1.15x taller than in the photo (copied from the model's stretched version; pasting fixes only the top half)"
+              "verdict": "pass",
+              "reason": ""
             },
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "the split is at exactly 50% of the height"
             },
             {
               "n": 5,
               "verdict": "cant_tell",
-              "reason": "the condensed sans headline is there, but the scan cues (lint, hard side light, washed colour) barely show"
+              "reason": "the scan cues barely show, and she is not cut by the left edge as the layout asks"
             },
             {
               "n": 6,
@@ -2875,7 +3046,7 @@
         "seconds": 32,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 44.4% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure centred, captions along the bottom",
@@ -2895,7 +3066,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -2904,8 +3075,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 44.4% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 44.4%"
             },
             {
               "n": 5,
@@ -2932,7 +3103,7 @@
         "seconds": 23,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.6% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure centred, captions along the bottom",
@@ -2952,7 +3123,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -2961,8 +3132,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.6% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.6%"
             },
             {
               "n": 5,
@@ -2989,7 +3160,7 @@
         "seconds": 37,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure centred, captions along the bottom",
@@ -3009,7 +3180,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -3018,8 +3189,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.5%"
             },
             {
               "n": 5,
@@ -3046,7 +3217,7 @@
         "seconds": 33,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 45.7% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure high right, headline low left",
@@ -3066,7 +3237,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -3075,8 +3246,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 45.7% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 45.7%"
             },
             {
               "n": 5,
@@ -3103,7 +3274,7 @@
         "seconds": 32,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure high right, headline low left",
@@ -3123,7 +3294,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -3132,8 +3303,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 43.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 43.5%"
             },
             {
               "n": 5,
@@ -3160,7 +3331,7 @@
         "seconds": 32,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 46.6% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "figure high right, headline low left",
@@ -3180,7 +3351,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -3189,8 +3360,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 46.6% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 46.6%"
             },
             {
               "n": 5,
@@ -3209,7 +3380,7 @@
     "checks": [
       "the only text is \"Hold the Breeze\", \"a summer, stitched by hand\", \"hat on, eyes closed\" and the stitch caption, spelled exactly, all in the lower half",
       "the upper half matches the original photo (same woman, face, pose, hat, orange shirt, backpack straps, palms, sky) with no stylisation",
-      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and her embroidered skin is as smooth as in the photo, with no wrinkle-like lines, dark gaps or speckles",
+      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and the skin of her face, neck and arms is stitched as a straight criss-cross grid that does not follow its curves",
       "the two halves meet at a clean midpoint line, nothing crosses it, and there is no frame or border",
       "each direction is unmistakable from its description",
       "type and graphics never cover the embroidered face or hands"
@@ -3217,35 +3388,39 @@
     "check_labels": [
       "Only the allowed text, spelled exactly",
       "Top half matches the photo",
-      "Same woman, real embroidery, smooth skin",
+      "Same woman, real embroidery, skin on a straight grid",
       "Clean 50/50 seam",
       "Direction is distinct",
       "Face and hands kept clear"
     ],
     "caveats": [
       {
-        "title": "The GPT Image top halves are a redraw, not the original photo.",
-        "text": "The GPT Image models redraw the photograph closely but not pixel for pixel. Pasting the original photo over the top half, a local step after generation, gives an exact copy; this page does that only for the Nano Banana 3 images."
+        "title": "12 images were replaced after the first run.",
+        "text": "The first run used Nano Banana 3 for 12 images. It stretched the photo in all 12, and about 9 looked like a near-photo in a box. MAI Image 2.7 replaced them on 2026-12-21, keeping each image's direction, layout, accent colour, thread finish and skin option. It took two rounds, and the total cost includes every image that was replaced or not used."
       },
       {
-        "title": "Nano Banana 3's top halves are the original photo, pasted in.",
-        "text": "Nano Banana 3 stretched the 16:9 photo about 1.13 to 1.2 times taller to fill its 3:2 top half, in all 12 of its images. On this page those 12 show the original photo pasted over the top half after generation, scaled to the half's height and trimmed 7.8% at each side, never stretched. In 4 of them (r145, r154, r181, r190) the embroidered woman was copied from the stretched version and is about 1.1 times taller; pasting cannot fix that. The GPT Image images are shown as generated."
+        "title": "MAI Image 2.7 copied its stitches from GPT Image.",
+        "text": "From wording alone, MAI Image 2.7 drew skin stitches that curved around her body. So its 12 images were made with a second picture: a close-up of a GPT Image 2.6 Sunburst result from this run, r049 for grid skin or r030 for all cross-stitch. Their stitch style is therefore borrowed, not the model's own. The stitches are still slightly larger, and the grid-skin images show crease lines on her raised palm, as r049 does."
       },
       {
-        "title": "The seam is not always at 50%.",
-        "text": "Nano Banana 3 put the split at exactly 50% in all 12 of its images, and 6 of the 42 GPT Image images did too. The other GPT Image images put it between about 40% and 47% of the height, most often near 44%, so their embroidered half is a little too tall."
+        "title": "Most images were finished after generation.",
+        "text": "In 47 of the 54 images the original photo was pasted over the top half. In 37 of those, 35 from GPT Image and 2 from MAI Image 2.7, the split was also moved to exactly 50%: the embroidered half was scaled down evenly, to between 84% and 94% of its size, and plain fabric from the same image was added at the sides. Nothing was stretched."
       },
       {
-        "title": "Nano Banana 3 often sets a near-photo in a box.",
-        "text": "In about 9 of its 12 images the lower half is a near-photographic picture in a rectangle on plain fabric, with plain printed type, rather than the direction's embroidery."
+        "title": "Seven GPT Image images are shown exactly as generated.",
+        "text": "r021, r100, r107, r121, r129 and r201 already had the split at 50%. In r200 the split stays at about 45%, because its palm trees run off the edge and added fabric would show. In these seven the top half is the model's close redraw of the photo, not the photo itself."
       },
       {
-        "title": "The models were not spread evenly over the options.",
-        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and Nano Banana 3 always got glossy silk. Comparing models by thread finish or accent colour is not fair in this run; by direction and skin option it is."
+        "title": "In r193 the skin grid is not straight.",
+        "text": "It tilts and curves with her face, which is what the brief tried to avoid. In r021 the stitches are uneven and bend slightly on her cheek. An earlier check passed both; they were caught when the skin was rechecked on all 54 images."
       },
       {
-        "title": "Scanned flat does not look scanned.",
-        "text": "The type differs, but the lint, hard side light and washed colour that make a scan rarely appear: most read as an ordinary poster on cream fabric."
+        "title": "Scanned flat does not fully look scanned.",
+        "text": "The type differs, but the hard side light and washed colour of a scan rarely appear in its nine images. r145 comes closest, with a stray thread and a few specks of lint."
+      },
+      {
+        "title": "The models cannot be compared fairly here.",
+        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and MAI Image 2.7 always got glossy silk. MAI Image 2.7 also got two pictures instead of one, the photo already placed on a 3:4 canvas plus the stitch sample, and longer instructions about her skin, hands, clothing and the wind threads. Its exact words therefore differ from those shown for each direction."
       }
     ],
     "private": false,
@@ -3340,7 +3515,7 @@
       "name": "Caught by the breeze",
       "idea": "Peony-blue linen like a summer sky, with long threads streaming from her hair and hat brim across the fabric like gusts of wind."
     },
-    "summary": "The same photograph, six creative directions and three models: 54 posters, with her skin stitched as a straight cross-stitch grid.",
+    "summary": "The same photograph, six creative directions and three models: 54 posters, with the original photo above and its hand-embroidered twin below.",
     "prompt": "A 3:4 vertical editorial art poster: the uploaded photograph, unmodified, in the upper half, and the same photograph reinterpreted as contemporary hand embroidery with restrained editorial typography in the lower half.",
     "prompt_trigger": "use Image Lab Pro, and explore creative directions",
     "stats": {
@@ -3348,19 +3523,18 @@
       "groups": 6,
       "models": 3,
       "model_labels": [
-        "Nano Banana 3",
+        "MAI Image 2.7",
         "GPT Image 2.5 Sunburst",
         "GPT Image 2.6 Sunburst"
       ],
-      "actual_usd": 2.4901,
-      "estimated_usd": 2.5056,
+      "actual_usd": 4.7529,
+      "estimated_usd": 4.7638,
       "sizes": [
-        "1104x1472",
-        "864x1152"
+        "1104x1472"
       ],
       "quality": "medium",
       "group_images": 9,
-      "group_usd": 0.4162
+      "group_usd": 0.4825
     },
     "batches": [
       {
@@ -3369,10 +3543,42 @@
         "estimated_usd": 2.5056,
         "images": 54,
         "title": "Full run",
-        "note": "54 images, 9 per direction, across three models"
+        "note": "54 images, 9 per direction, across three models; 42 are shown"
+      },
+      {
+        "no": 2,
+        "actual_usd": 0.8552,
+        "estimated_usd": 0.8544,
+        "images": 12,
+        "title": "First MAI Image 2.7 set",
+        "note": "12 images to replace the 12 from Nano Banana 3; none are shown, because her skin did not match the other images"
+      },
+      {
+        "no": 3,
+        "actual_usd": 0.2149,
+        "estimated_usd": 0.213801,
+        "images": 3,
+        "title": "First MAI redos",
+        "note": "3 of those made again; none are shown"
+      },
+      {
+        "no": 4,
+        "actual_usd": 0.9527,
+        "estimated_usd": 0.95,
+        "images": 12,
+        "title": "MAI Image 2.7 with a stitch sample",
+        "note": "The same 12 made again with a close-up to copy the stitches from; 9 are shown"
+      },
+      {
+        "no": 5,
+        "actual_usd": 0.24,
+        "estimated_usd": 0.24,
+        "images": 3,
+        "title": "Last redos",
+        "note": "3 of those made again to fix two spelling mistakes, an added belt and threads across her arm; all 3 are shown"
       }
     ],
-    "generated_on": "2026-12-18",
+    "generated_on": "2026-12-18 to 2026-12-21",
     "attribution": {
       "text": "Generated with CogFoundry's model gateway",
       "url": "https://cogfoundry.ai"
@@ -3384,13 +3590,13 @@
         "label": "A",
         "row": "r181",
         "asset": "assets/d6-alternative-01.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.0423,
-        "seconds": 43,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.0785,
+        "seconds": 46,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "wind streaming left to right",
@@ -3410,22 +3616,22 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
-              "verdict": "cant_tell",
-              "reason": "the embroidered woman is about 1.15x taller than in the photo (copied from the model's stretched version; pasting fixes only the top half)"
+              "verdict": "pass",
+              "reason": "the grid is straight on her face, neck and arms; crease lines show on her raised palm close up"
             },
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "the split is at exactly 50% of the height"
             },
             {
               "n": 5,
-              "verdict": "cant_tell",
-              "reason": "the wind threads are there, but the palms are a near-photo and the headline is small and plain"
+              "verdict": "pass",
+              "reason": ""
             },
             {
               "n": 6,
@@ -3447,7 +3653,7 @@
         "seconds": 23,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 44.3% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "wind streaming left to right",
@@ -3467,7 +3673,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -3476,8 +3682,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 44.3% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 44.3%"
             },
             {
               "n": 5,
@@ -3498,13 +3704,13 @@
         "label": "C",
         "row": "r190",
         "asset": "assets/d6-alternative-03.jpg",
-        "model_label": "Nano Banana 3",
-        "model_url": "https://cogfoundry.ai/en/models/google/gemini-nano-banana-3/",
-        "cost_usd": 0.051,
-        "seconds": 24,
-        "actual_size": "864x1152",
+        "model_label": "MAI Image 2.7",
+        "model_url": "https://cogfoundry.ai/en/models/azure/mai-image-2.7/",
+        "cost_usd": 0.0811,
+        "seconds": 49,
+        "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "Top half: the original photo, pasted after generation.",
+        "note": "Top half: the original photo, pasted after generation. Stitches copied from a close-up of a GPT Image result.",
         "take": 1,
         "levers": {
           "layout": "wind streaming left to right",
@@ -3524,22 +3730,22 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "the original photo, pasted over the top half after generation: scaled to the half's height and trimmed 7.8% at each side, not stretched"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
-              "verdict": "cant_tell",
-              "reason": "the embroidered woman is about 1.10x taller than in the photo (copied from the model's stretched version; pasting fixes only the top half)"
+              "verdict": "pass",
+              "reason": ""
             },
             {
               "n": 4,
               "verdict": "pass",
-              "reason": "the seam is at 50% of the height"
+              "reason": "moved to exactly 50% after generation; the model had put it higher"
             },
             {
               "n": 5,
-              "verdict": "cant_tell",
-              "reason": "the wind threads are there, but the picture is a near-photo in a box and the headline is small and plain"
+              "verdict": "pass",
+              "reason": ""
             },
             {
               "n": 6,
@@ -3561,7 +3767,7 @@
         "seconds": 36,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 44.1% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "threads rising across the top",
@@ -3581,17 +3787,17 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
-              "verdict": "pass",
-              "reason": ""
+              "verdict": "fail",
+              "reason": "the grid tilts and curves with her face instead of running straight"
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 44.1% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 44.1%"
             },
             {
               "n": 5,
@@ -3732,7 +3938,7 @@
         "seconds": 32,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 46.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "threads sweeping down into the headline",
@@ -3752,7 +3958,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -3761,8 +3967,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 46.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 46.5%"
             },
             {
               "n": 5,
@@ -3789,7 +3995,7 @@
         "seconds": 36,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 44.5% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "threads sweeping down into the headline",
@@ -3809,7 +4015,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -3818,8 +4024,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 44.5% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 44.5%"
             },
             {
               "n": 5,
@@ -3846,7 +4052,7 @@
         "seconds": 36,
         "actual_size": "1104x1472",
         "status": "COMPLETED",
-        "note": "check 4: the seam is at about 42.8% of the height, not 50%; nothing crosses it and there is no frame",
+        "note": "Split moved to 50% after generation, with the original photo on top.",
         "take": 1,
         "levers": {
           "layout": "threads sweeping down into the headline",
@@ -3866,7 +4072,7 @@
             {
               "n": 2,
               "verdict": "pass",
-              "reason": "a close redraw of the photo, not its pixels; its proportions are kept"
+              "reason": "the original photo, pasted over the top half after generation, never stretched"
             },
             {
               "n": 3,
@@ -3875,8 +4081,8 @@
             },
             {
               "n": 4,
-              "verdict": "fail",
-              "reason": "the seam is at about 42.8% of the height, not 50%; nothing crosses it and there is no frame"
+              "verdict": "pass",
+              "reason": "moved to exactly 50% after generation; the model had put it at about 42.8%"
             },
             {
               "n": 5,
@@ -3895,7 +4101,7 @@
     "checks": [
       "the only text is \"Hold the Breeze\", \"a summer, stitched by hand\", \"hat on, eyes closed\" and the stitch caption, spelled exactly, all in the lower half",
       "the upper half matches the original photo (same woman, face, pose, hat, orange shirt, backpack straps, palms, sky) with no stylisation",
-      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and her embroidered skin is as smooth as in the photo, with no wrinkle-like lines, dark gaps or speckles",
+      "the lower half is clearly the same woman and pose as real thread embroidery with visible stitches, not a filter, and the skin of her face, neck and arms is stitched as a straight criss-cross grid that does not follow its curves",
       "the two halves meet at a clean midpoint line, nothing crosses it, and there is no frame or border",
       "each direction is unmistakable from its description",
       "type and graphics never cover the embroidered face or hands"
@@ -3903,35 +4109,39 @@
     "check_labels": [
       "Only the allowed text, spelled exactly",
       "Top half matches the photo",
-      "Same woman, real embroidery, smooth skin",
+      "Same woman, real embroidery, skin on a straight grid",
       "Clean 50/50 seam",
       "Direction is distinct",
       "Face and hands kept clear"
     ],
     "caveats": [
       {
-        "title": "The GPT Image top halves are a redraw, not the original photo.",
-        "text": "The GPT Image models redraw the photograph closely but not pixel for pixel. Pasting the original photo over the top half, a local step after generation, gives an exact copy; this page does that only for the Nano Banana 3 images."
+        "title": "12 images were replaced after the first run.",
+        "text": "The first run used Nano Banana 3 for 12 images. It stretched the photo in all 12, and about 9 looked like a near-photo in a box. MAI Image 2.7 replaced them on 2026-12-21, keeping each image's direction, layout, accent colour, thread finish and skin option. It took two rounds, and the total cost includes every image that was replaced or not used."
       },
       {
-        "title": "Nano Banana 3's top halves are the original photo, pasted in.",
-        "text": "Nano Banana 3 stretched the 16:9 photo about 1.13 to 1.2 times taller to fill its 3:2 top half, in all 12 of its images. On this page those 12 show the original photo pasted over the top half after generation, scaled to the half's height and trimmed 7.8% at each side, never stretched. In 4 of them (r145, r154, r181, r190) the embroidered woman was copied from the stretched version and is about 1.1 times taller; pasting cannot fix that. The GPT Image images are shown as generated."
+        "title": "MAI Image 2.7 copied its stitches from GPT Image.",
+        "text": "From wording alone, MAI Image 2.7 drew skin stitches that curved around her body. So its 12 images were made with a second picture: a close-up of a GPT Image 2.6 Sunburst result from this run, r049 for grid skin or r030 for all cross-stitch. Their stitch style is therefore borrowed, not the model's own. The stitches are still slightly larger, and the grid-skin images show crease lines on her raised palm, as r049 does."
       },
       {
-        "title": "The seam is not always at 50%.",
-        "text": "Nano Banana 3 put the split at exactly 50% in all 12 of its images, and 6 of the 42 GPT Image images did too. The other GPT Image images put it between about 40% and 47% of the height, most often near 44%, so their embroidered half is a little too tall."
+        "title": "Most images were finished after generation.",
+        "text": "In 47 of the 54 images the original photo was pasted over the top half. In 37 of those, 35 from GPT Image and 2 from MAI Image 2.7, the split was also moved to exactly 50%: the embroidered half was scaled down evenly, to between 84% and 94% of its size, and plain fabric from the same image was added at the sides. Nothing was stretched."
       },
       {
-        "title": "Nano Banana 3 often sets a near-photo in a box.",
-        "text": "In about 9 of its 12 images the lower half is a near-photographic picture in a rectangle on plain fabric, with plain printed type, rather than the direction's embroidery."
+        "title": "Seven GPT Image images are shown exactly as generated.",
+        "text": "r021, r100, r107, r121, r129 and r201 already had the split at 50%. In r200 the split stays at about 45%, because its palm trees run off the edge and added fabric would show. In these seven the top half is the model's close redraw of the photo, not the photo itself."
       },
       {
-        "title": "The models were not spread evenly over the options.",
-        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and Nano Banana 3 always got glossy silk. Comparing models by thread finish or accent colour is not fair in this run; by direction and skin option it is."
+        "title": "In r193 the skin grid is not straight.",
+        "text": "It tilts and curves with her face, which is what the brief tried to avoid. In r021 the stitches are uneven and bend slightly on her cheek. An earlier check passed both; they were caught when the skin was rechecked on all 54 images."
       },
       {
-        "title": "Scanned flat does not look scanned.",
-        "text": "The type differs, but the lint, hard side light and washed colour that make a scan rarely appear: most read as an ordinary poster on cream fabric."
+        "title": "Scanned flat does not fully look scanned.",
+        "text": "The type differs, but the hard side light and washed colour of a scan rarely appear in its nine images. r145 comes closest, with a stray thread and a few specks of lint."
+      },
+      {
+        "title": "The models cannot be compared fairly here.",
+        "text": "GPT Image 2.5 Sunburst always got matte wool and peony blue, and MAI Image 2.7 always got glossy silk. MAI Image 2.7 also got two pictures instead of one, the photo already placed on a 3:4 canvas plus the stitch sample, and longer instructions about her skin, hands, clothing and the wind threads. Its exact words therefore differ from those shown for each direction."
       }
     ],
     "private": false,
